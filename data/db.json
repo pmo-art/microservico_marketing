@@ -1,0 +1,121 @@
+{
+  "clients": [
+    {
+      "id": "jaboatao",
+      "name": "PGM Jaboatão",
+      "subdomain": "jaboatao.spa.coreplan.com.br",
+      "createdAt": "2026-08-29T16:10:45.580Z"
+    },
+    {
+      "id": "sao-luis",
+      "name": "PGM São Luís",
+      "subdomain": "saoluis.spa.coreplan.com.br",
+      "createdAt": "2026-08-29T16:10:45.581Z"
+    }
+  ],
+  "newsItems": [
+    {
+      "id": "bb334cf4-5a72-4d2b-8c90-ec45ad816c44",
+      "status": "published",
+      "createdAt": "2026-08-29T16:10:45.583Z",
+      "publishedAtSystem": "2026-08-29T16:10:45.584Z",
+      "category": "inteligencia_artificial",
+      "title": "IA passa a apoiar a triagem de expedientes",
+      "subtitle": "O SPA agora lê o conteúdo recebido, identifica o tipo de demanda e direciona automaticamente o expediente ao núcleo responsável.",
+      "description": "O modelo analisa o texto do expediente recebido e sugere o núcleo responsável e o tipo de demanda, reduzindo o tempo de triagem manual. A classificação pode ser revisada pelo usuário antes da confirmação.",
+      "publishedAt": "2026-08-27",
+      "target": {
+        "mode": "all"
+      }
+    },
+    {
+      "id": "d3cf6127-3841-4376-a0a0-422558c3dba9",
+      "status": "published",
+      "createdAt": "2026-08-29T16:10:45.584Z",
+      "publishedAtSystem": "2026-08-29T16:10:45.584Z",
+      "category": "melhoria",
+      "title": "Assinatura automática reduz etapas na geração de documentos",
+      "subtitle": "Com o usuário autenticado, o SPA pode gerar e assinar documentos por carimbo dentro do próprio fluxo, tornando a operação mais simples e ágil.",
+      "description": "A assinatura por carimbo elimina a necessidade de exportar o documento para assinar em outra ferramenta e reimportar. Fica disponível para os fluxos que já usam autenticação do usuário.",
+      "publishedAt": "2026-08-26",
+      "target": {
+        "mode": "all"
+      }
+    },
+    {
+      "id": "3bd89cad-ce4c-4f0b-907b-027112198af6",
+      "status": "published",
+      "createdAt": "2026-08-29T16:10:45.585Z",
+      "publishedAtSystem": "2026-08-29T16:10:45.585Z",
+      "category": "novo_fluxo",
+      "title": "Execução Fiscal ganha fluxo mais integrado e automatizado",
+      "subtitle": "O novo fluxo reúne distribuição, elaboração de peças, peticionamento e novas movimentações, com integração às comunicações do Tribunal.",
+      "description": "As movimentações recebidas do Tribunal são vinculadas automaticamente ao processo correspondente no SPA, reduzindo lançamento manual e risco de perda de prazo.",
+      "publishedAt": "2026-08-24",
+      "target": {
+        "mode": "all"
+      }
+    },
+    {
+      "id": "7b9e84dd-58d6-4b14-a3ed-f769c63007c6",
+      "status": "published",
+      "createdAt": "2026-08-29T16:10:45.586Z",
+      "publishedAtSystem": "2026-08-29T16:10:45.586Z",
+      "category": "resultado",
+      "title": "Arrecadação avança 8,94% no primeiro semestre de 2026",
+      "subtitle": "O resultado reflete a evolução da gestão e do acompanhamento da arrecadação na PGM São Luís.",
+      "description": "O crescimento foi impulsionado pelo acompanhamento mais próximo das execuções fiscais e pelas novas rotinas de cobrança implantadas no primeiro trimestre.",
+      "publishedAt": "2026-08-25",
+      "target": {
+        "mode": "clients",
+        "clientIds": [
+          "sao-luis"
+        ]
+      }
+    }
+  ],
+  "clientNewsState": [
+    {
+      "clientId": "jaboatao",
+      "newsItemId": "bb334cf4-5a72-4d2b-8c90-ec45ad816c44",
+      "read": false,
+      "deliveredAt": "2026-08-29T16:10:45.584Z"
+    },
+    {
+      "clientId": "sao-luis",
+      "newsItemId": "bb334cf4-5a72-4d2b-8c90-ec45ad816c44",
+      "read": false,
+      "deliveredAt": "2026-08-29T16:10:45.584Z"
+    },
+    {
+      "clientId": "jaboatao",
+      "newsItemId": "d3cf6127-3841-4376-a0a0-422558c3dba9",
+      "read": false,
+      "deliveredAt": "2026-08-29T16:10:45.584Z"
+    },
+    {
+      "clientId": "sao-luis",
+      "newsItemId": "d3cf6127-3841-4376-a0a0-422558c3dba9",
+      "read": false,
+      "deliveredAt": "2026-08-29T16:10:45.584Z"
+    },
+    {
+      "clientId": "jaboatao",
+      "newsItemId": "3bd89cad-ce4c-4f0b-907b-027112198af6",
+      "read": false,
+      "deliveredAt": "2026-08-29T16:10:45.585Z"
+    },
+    {
+      "clientId": "sao-luis",
+      "newsItemId": "3bd89cad-ce4c-4f0b-907b-027112198af6",
+      "read": false,
+      "deliveredAt": "2026-08-29T16:10:45.585Z"
+    },
+    {
+      "clientId": "sao-luis",
+      "newsItemId": "7b9e84dd-58d6-4b14-a3ed-f769c63007c6",
+      "read": false,
+      "deliveredAt": "2026-08-29T16:10:45.586Z"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8" />
+<title>Comunicações — Detalhes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root {
+    --blue: #2f6fed;
+    --blue-dark: #1d54cc;
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --border: #e6e9ef;
+    --bg: #f4f6fa;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--ink); }
+
+  .topbar {
+    background: linear-gradient(180deg, var(--blue), var(--blue-dark));
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+  }
+  .topbar-left { display: flex; align-items: center; gap: 14px; font-weight: 600; }
+  .search {
+    background: rgba(255,255,255,0.18);
+    border-radius: 10px;
+    padding: 8px 14px;
+    flex: 1;
+    max-width: 520px;
+    margin: 0 24px;
+    color: rgba(255,255,255,0.85);
+    font-size: 13px;
+  }
+  .topbar-right { display: flex; align-items: center; gap: 16px; }
+
+  main { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; }
+
+  .breadcrumb { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+  .breadcrumb a { color: var(--blue); text-decoration: none; cursor: pointer; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .section-label {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+    color: var(--blue); margin: 18px 0 10px; text-transform: uppercase;
+  }
+
+  .article-card {
+    background: white; border: 1px solid var(--border); border-radius: 14px;
+    padding: 26px 28px;
+  }
+  .article-badge {
+    display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.02em;
+    padding: 2px 10px; border-radius: 999px; color: white; margin-bottom: 12px;
+  }
+  .article-badge.blue { background: #2f6fed; }
+  .article-badge.green { background: #16a34a; }
+  .article-badge.amber { background: #b45309; }
+  .article-badge.purple { background: #7c3aed; }
+
+  .article-title { font-size: 22px; font-weight: 700; margin: 0 0 8px; line-height: 1.3; }
+  .article-subtitle { font-size: 14px; color: #374151; margin: 0 0 16px; line-height: 1.5; }
+  .article-meta {
+    display: flex; flex-wrap: wrap; gap: 18px; font-size: 13px; color: var(--muted);
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    padding: 12px 0; margin-bottom: 20px;
+  }
+  .article-body { font-size: 14px; line-height: 1.75; color: #1f2937; }
+  .article-body p { margin: 0 0 14px; }
+  .article-body p:last-child { margin-bottom: 0; }
+  .article-body img { max-width: 100%; border-radius: 8px; margin: 6px 0 14px; display: block; }
+  .article-body h1, .article-body h2, .article-body h3 { margin: 18px 0 10px; line-height: 1.3; }
+  .article-body h1:first-child, .article-body h2:first-child, .article-body h3:first-child { margin-top: 0; }
+  .article-body ul, .article-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .article-body a { color: var(--blue); }
+
+  .empty { text-align: center; color: var(--muted); padding: 60px 0; font-size: 14px; }
+
+  .preview-banner {
+    background: #fff7e6; color: #92400e; border-bottom: 1px solid #fde3a7;
+    padding: 8px 24px; font-size: 13px; display: none; align-items: center; gap: 8px;
+  }
+</style>
+</head>
+<body>
+
+<div id="file-protocol-warning" style="display:none; background:#b91c1c; color:white; padding:12px 20px; font-size:13px; text-align:center; line-height:1.5;">
+  ⚠️ Esta página foi aberta direto do arquivo no seu computador (o endereço começa com <code style="background:rgba(255,255,255,0.2); color:white">file://</code>) — por isso nada funciona. Abra um terminal na pasta do projeto, rode <code style="background:rgba(255,255,255,0.2); color:white">npm start</code> e depois acesse <strong>http://localhost:3737/preview.html</strong> pelo navegador (não dê duplo clique no arquivo).
+</div>
+<script>
+  if (location.protocol === "file:") {
+    document.getElementById("file-protocol-warning").style.display = "block";
+  }
+</script>
+
+<div class="preview-banner" id="preview-banner">
+  ⚠️ Pré-visualização — esta tela simula como a matéria vai aparecer no SPA do cliente. Nada aqui é enviado de verdade.
+</div>
+
+<div class="topbar">
+  <div class="topbar-left">☰ &nbsp; SPA <span style="font-weight:400; opacity:0.85" id="client-name">PGM</span></div>
+  <div class="search">🔎 &nbsp; Procure por processos, pessoas, arquivos e documentos…</div>
+  <div class="topbar-right">
+    <span>📣</span>
+    <span>💬</span>
+    <span>⛶</span>
+    <span>♿</span>
+  </div>
+</div>
+
+<main>
+  <div class="breadcrumb"><a id="back-link">Comunicações</a> &nbsp;›&nbsp; Detalhes</div>
+  <div class="section-label">Comunicações</div>
+  <div id="article-container">Carregando…</div>
+</main>
+
+<script>
+function qs(name) {
+  return new URLSearchParams(location.search).get(name);
+}
+
+function formatDate(iso) {
+  const [y, m, d] = iso.split("-");
+  const meses = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+  return `${parseInt(d, 10)} de ${meses[parseInt(m, 10) - 1]} de ${y}`;
+}
+
+const CATEGORY_META = {
+  inteligencia_artificial: { label: "INTELIGÊNCIA ARTIFICIAL", color: "blue" },
+  melhoria: { label: "MELHORIA", color: "green" },
+  resultado: { label: "RESULTADO", color: "amber" },
+  novo_fluxo: { label: "NOVO FLUXO", color: "purple" },
+};
+
+function targetLabel(target) {
+  if (target.mode === "all") return "Todos os clientes";
+  if (target.clientIds.length === 1) return `1 cliente (${target.clientIds[0]})`;
+  return `${target.clientIds.length} clientes (${target.clientIds.join(", ")})`;
+}
+
+// A descrição vem do editor de formatação do admin (negrito, listas,
+// títulos, imagens em base64 embutidas etc.), já como HTML. Sanitizamos
+// antes de injetar na página — sem depender de biblioteca externa via CDN,
+// pelo mesmo motivo do editor: a página roda offline e a rede da PGM pode
+// bloquear CDNs. Descrições antigas (texto puro, sem tags) ainda funcionam:
+// nesse caso só quebramos as linhas em parágrafos.
+const ALLOWED_TAGS = new Set([
+  "P", "BR", "B", "STRONG", "I", "EM", "U", "UL", "OL", "LI",
+  "H1", "H2", "H3", "H4", "A", "IMG", "DIV", "SPAN",
+]);
+const STRIP_ENTIRELY = new Set(["SCRIPT", "STYLE", "IFRAME", "OBJECT", "EMBED"]);
+
+function sanitizeHtml(html) {
+  const template = document.createElement("template");
+  template.innerHTML = html;
+  const clean = (node) => {
+    [...node.childNodes].forEach((child) => {
+      if (child.nodeType === Node.ELEMENT_NODE) {
+        if (STRIP_ENTIRELY.has(child.tagName)) {
+          node.removeChild(child);
+          return;
+        }
+        if (!ALLOWED_TAGS.has(child.tagName)) {
+          // Tag não permitida, mas inofensiva (ex: <table>): descarta só a
+          // tag e preserva o texto/filhos dela, em vez de apagar tudo.
+          while (child.firstChild) node.insertBefore(child.firstChild, child);
+          node.removeChild(child);
+          return;
+        }
+        [...child.attributes].forEach((attr) => {
+          const name = attr.name.toLowerCase();
+          const isImg = child.tagName === "IMG";
+          const keep = (isImg && (name === "src" || name === "alt"))
+            || (child.tagName === "A" && name === "href");
+          if (!keep) { child.removeAttribute(attr.name); return; }
+          if (name === "href" && /^\s*javascript:/i.test(attr.value)) child.removeAttribute(attr.name);
+        });
+        clean(child);
+      } else if (child.nodeType !== Node.TEXT_NODE) {
+        node.removeChild(child);
+      }
+    });
+  };
+  clean(template.content);
+  return template.innerHTML;
+}
+
+function descriptionToBodyHtml(description) {
+  if (!description) return "";
+  const looksLikeHtml = /<[a-z][\s\S]*>/i.test(description);
+  const raw = looksLikeHtml
+    ? description
+    : description.split("\n").filter((p) => p.trim()).map((p) => `<p>${p}</p>`).join("");
+  return sanitizeHtml(raw);
+}
+
+function renderArticle(container, { badgeColor, badgeLabel, title, subtitle, metaHtml, description }) {
+  const bodyHtml = descriptionToBodyHtml(description);
+  container.innerHTML = `
+    <div class="article-card">
+      <span class="article-badge ${badgeColor}">${badgeLabel}</span>
+      <h1 class="article-title">${title}</h1>
+      <p class="article-subtitle">${subtitle}</p>
+      <div class="article-meta">${metaHtml}</div>
+      ${bodyHtml ? `<div class="article-body">${bodyHtml}</div>` : ""}
+    </div>
+  `;
+}
+
+const connectionErrorHtml = `<div class="empty" style="color:#b91c1c">
+  Não foi possível conectar ao microsserviço. Confira se o servidor está rodando (\`npm start\`)
+  e se esta página foi aberta em http://localhost:3737 — não pelo arquivo diretamente.
+</div>`;
+
+// Modo cliente: /clients/:id/versions só traz novidades já publicadas e
+// entregues àquele cliente — é o que a tela real "Novidades do SPA" usa.
+async function loadClientMode(clientId, id) {
+  const container = document.getElementById("article-container");
+  document.getElementById("back-link").addEventListener("click", () => {
+    location.href = `preview.html?client=${encodeURIComponent(clientId)}`;
+  });
+
+  let clientsData, versionsData;
+  try {
+    [clientsData, versionsData] = await Promise.all([
+      fetch("/admin/clients").then((r) => r.json()),
+      fetch(`/clients/${encodeURIComponent(clientId)}/versions`).then((r) => r.json()),
+    ]);
+  } catch (err) {
+    container.innerHTML = connectionErrorHtml;
+    return;
+  }
+
+  const client = clientsData.items.find((c) => c.id === clientId);
+  const clientName = client ? client.name : clientId;
+  document.getElementById("client-name").textContent = clientName;
+
+  const item = versionsData.items.find((n) => n.id === id);
+  if (!item) {
+    container.innerHTML = `<div class="empty">Esta comunicação não está disponível para este cliente (pode não ter sido publicada, ou o id não existe).</div>`;
+    return;
+  }
+
+  renderArticle(container, {
+    badgeColor: item.color,
+    badgeLabel: item.categoryLabel,
+    title: item.title,
+    subtitle: item.subtitle,
+    description: item.description,
+    metaHtml: `
+      <span>📅 Publicado em: ${formatDate(item.publishedAt)}</span>
+      <span>🏢 Cliente: ${clientName}</span>
+    `,
+  });
+}
+
+// Modo pré-visualização (admin): usa /admin/news/:id diretamente, então
+// funciona tanto para rascunhos quanto para novidades já publicadas — é
+// para onde o botão "Visualizar" e a notificação de exemplo apontam.
+async function loadPreviewMode(id) {
+  const container = document.getElementById("article-container");
+  document.getElementById("preview-banner").style.display = "flex";
+  document.getElementById("client-name").textContent = "PGM";
+  document.getElementById("back-link").addEventListener("click", () => {
+    location.href = "admin.html";
+  });
+
+  let item;
+  try {
+    const res = await fetch(`/admin/news/${encodeURIComponent(id)}`);
+    if (!res.ok) throw new Error(res.status === 404 ? "Novidade não encontrada." : `Erro ${res.status}`);
+    item = await res.json();
+  } catch (err) {
+    if (err.message === "Novidade não encontrada.") {
+      container.innerHTML = `<div class="empty">${err.message}</div>`;
+    } else {
+      container.innerHTML = connectionErrorHtml;
+    }
+    return;
+  }
+
+  const cat = CATEGORY_META[item.category] || { label: item.category, color: "blue" };
+  renderArticle(container, {
+    badgeColor: cat.color,
+    badgeLabel: cat.label,
+    title: item.title,
+    subtitle: item.subtitle,
+    description: item.description,
+    metaHtml: `
+      <span>📅 Disponibilizado em: ${formatDate(item.publishedAt)}</span>
+      <span>🏷️ Status: ${item.status === "published" ? "Publicada" : "Rascunho"}</span>
+      <span>🎯 Destino: ${targetLabel(item.target)}</span>
+    `,
+  });
+}
+
+async function load() {
+  const clientId = qs("client");
+  const id = qs("id");
+  const previewId = qs("previewId");
+
+  if (previewId) {
+    return loadPreviewMode(previewId);
+  }
+
+  if (!clientId || !id) {
+    document.getElementById("article-container").innerHTML =
+      `<div class="empty">Link inválido — faltam informações de cliente ou de novidade na URL.</div>`;
+    document.getElementById("back-link").addEventListener("click", () => { location.href = "admin.html"; });
+    return;
+  }
+
+  return loadClientMode(clientId, id);
+}
+
+load();
+</script>
+</body>
+</html>

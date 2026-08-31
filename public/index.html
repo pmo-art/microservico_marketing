@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8" />
+<title>spa-novidades-svc</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root {
+    --blue: #2f6fed;
+    --blue-dark: #1d4fc4;
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --bg: #f5f7fb;
+    --ok: #16a34a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  header {
+    background: var(--blue);
+    color: white;
+    padding: 18px 28px;
+  }
+  header h1 { font-size: 18px; margin: 0; font-weight: 600; }
+  header span { font-size: 13px; opacity: 0.85; }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 60px;
+  }
+  .cards { display: grid; gap: 16px; grid-template-columns: 1fr 1fr; }
+  @media (max-width: 620px) { .cards { grid-template-columns: 1fr; } }
+  a.card {
+    display: block;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    text-decoration: none;
+    color: inherit;
+  }
+  a.card:hover { border-color: var(--blue); }
+  a.card .icon { font-size: 26px; margin-bottom: 8px; }
+  a.card h2 { font-size: 15px; margin: 0 0 4px; color: var(--ink); }
+  a.card p { font-size: 13px; color: var(--muted); margin: 0; }
+  .health { margin-top: 24px; font-size: 13px; color: var(--muted); }
+  .health strong { color: var(--ok); }
+  .note {
+    margin-top: 28px;
+    font-size: 13px;
+    color: var(--muted);
+    background: #fff7e6;
+    border: 1px solid #fde3a7;
+    border-radius: 10px;
+    padding: 12px 16px;
+  }
+  code { background: #eef1f6; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<div id="file-protocol-warning" style="display:none; background:#b91c1c; color:white; padding:12px 20px; font-size:13px; text-align:center; line-height:1.5;">
+  ⚠️ Esta página foi aberta direto do arquivo no seu computador (o endereço começa com <code style="background:rgba(255,255,255,0.2); color:white">file://</code>) — por isso nada funciona. Abra um terminal na pasta do projeto, rode <code style="background:rgba(255,255,255,0.2); color:white">npm start</code> e depois acesse <strong>http://localhost:3737/</strong> pelo navegador (não dê duplo clique no arquivo).
+</div>
+<script>
+  if (location.protocol === "file:") {
+    document.getElementById("file-protocol-warning").style.display = "block";
+  }
+</script>
+
+<header>
+  <h1>spa-novidades-svc</h1>
+  <span>protótipo de microsserviço · alimenta a tela "Novidades do SPA"</span>
+</header>
+
+<main>
+  <div class="cards">
+    <a class="card" href="admin.html">
+      <div class="icon">🗂️</div>
+      <h2>Painel de Conteúdo</h2>
+      <p>Cadastrar, visualizar e publicar novidades para 1 cliente, vários ou todos.</p>
+    </a>
+    <a class="card" href="preview.html?client=jaboatao">
+      <div class="icon">📣</div>
+      <h2>Preview da tela do SPA</h2>
+      <p>Como a tela "Novidades do SPA" aparece de verdade para um cliente, ao vivo.</p>
+    </a>
+  </div>
+
+  <p class="health" id="health">Verificando status do servidor…</p>
+
+  <div class="note">
+    As rotas <code>/admin/...</code> e <code>/clients/...</code> são a API do microsserviço (JSON), não
+    páginas — por isso <code>/admin</code> sozinho, sem <code>.html</code>, retorna
+    <code>{"error":"Rota não encontrada"}</code>. Use os links acima para abrir as telas.
+  </div>
+</main>
+
+<script>
+  fetch("/health")
+    .then((r) => r.json())
+    .then((data) => {
+      document.getElementById("health").innerHTML =
+        `Servidor <strong>ok</strong> · rodando há ${Math.round(data.uptime)}s`;
+    })
+    .catch(() => {
+      document.getElementById("health").textContent =
+        "Não foi possível confirmar o status do servidor. Confira se ele está rodando (`npm start`) e se você acessou http://localhost:3737/ pelo navegador.";
+    });
+</script>
+</body>
+</html>
