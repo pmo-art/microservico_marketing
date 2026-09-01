@@ -219,7 +219,7 @@
 
       <label>Destino</label>
       <div class="target-modes">
-        <label><input type="radio" name="mode" value="bulk" checked /> Vários clientes</label>
+        <label><input type="radio" name="mode" value="bulk" checked /> Selecionar clientes</label>
         <label><input type="radio" name="mode" value="all" /> Todos os clientes</label>
       </div>
       <div class="client-list" id="client-checkboxes"></div>
@@ -553,7 +553,7 @@ document.getElementById("form-news").addEventListener("submit", async (e) => {
   } else {
     const selected = Array.from(document.querySelectorAll('input[name="client"]:checked')).map(c => c.value);
     if (mode === "bulk" && selected.length < 1) {
-      msg.textContent = "Selecione ao menos 1 cliente para o modo 'Vários clientes'.";
+      msg.textContent = "Selecione ao menos 1 cliente para o modo 'Selecionar clientes'.";
       msg.className = "msg err";
       return;
     }
