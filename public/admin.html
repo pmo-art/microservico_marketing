@@ -402,7 +402,7 @@ async function loadClients() {
     clients = data.items;
     const box = document.getElementById("client-checkboxes");
     box.innerHTML = clients.length
-      ? clients.map(c => `<label><input type="checkbox" name="client" value="${c.id}" /> ${c.name} (${c.id})</label>`).join("")
+      ? clients.map(c => `<label><input type="checkbox" name="client" value="${c.id}" /> ${c.name}</label>`).join("")
       : "<p style='color:#6b7280;font-size:13px;margin:0'>Nenhum cliente cadastrado (rode <code>npm run seed</code>).</p>";
     updateClientListVisibility();
   } catch (err) {

@@ -21,6 +21,6 @@
  *
  * Atualizar manualmente a cada entrega (formato livre: data + sequencial).
  */
-const BUILD = "2026-08-29.1";
+const BUILD = "2026-09-01.1";
 
 module.exports = { BUILD };

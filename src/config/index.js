@@ -14,11 +14,24 @@ require("dotenv").config({ quiet: true });
 
 const DEFAULT_DB_PATH = path.join(__dirname, "..", "..", "data", "db.json");
 
-const config = {
-  nodeEnv: process.env.NODE_ENV || "development",
-  port: Number(process.env.PORT) || 3737,
-  dbPath: process.env.DB_PATH || DEFAULT_DB_PATH,
-  isTest: process.env.NODE_ENV === "test",
-};
+/**
+ * Monta o objeto de configuração a partir de um mapa de variáveis de
+ * ambiente. Extraído como função pura (em vez de ler `process.env`
+ * diretamente no corpo do módulo) para que os testes possam exercitar cada
+ * combinação de variáveis sem precisar mexer no `process.env` global nem
+ * recorrer a `jest.resetModules()`.
+ */
+function loadConfig(env = process.env) {
+  return {
+    nodeEnv: env.NODE_ENV || "development",
+    port: Number(env.PORT) || 3737,
+    dbPath: env.DB_PATH || DEFAULT_DB_PATH,
+    isTest: env.NODE_ENV === "test",
+  };
+}
+
+const config = loadConfig(process.env);
+config.loadConfig = loadConfig;
+config.DEFAULT_DB_PATH = DEFAULT_DB_PATH;
 
 module.exports = config;

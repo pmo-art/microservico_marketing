@@ -65,6 +65,17 @@ describe("Tenant API — /clients/:clientId/*", () => {
     expect(unread.body.unread).toBe(0);
   });
 
+  test("GET /clients/:id/notifications lista as notificações do cliente", async () => {
+    const itemId = await createAndPublish(ctx.app, { mode: "clients", clientIds: ["jaboatao"] });
+
+    const res = await request(ctx.app).get("/clients/jaboatao/notifications");
+    expect(res.status).toBe(200);
+    expect(res.body.client).toBe("jaboatao");
+    expect(res.body.items).toHaveLength(1);
+    expect(res.body.items[0].id).toBe(itemId);
+    expect(res.body.items[0].read).toBe(false);
+  });
+
   test("GET /health responde ok", async () => {
     const res = await request(ctx.app).get("/health");
     expect(res.status).toBe(200);

@@ -74,7 +74,11 @@ routes  →  controllers  →  services  →  repositories  →  JsonDatabase (d
 - **`src/repositories/NewsRepository.js`** — CRUD cru sobre `{ clients, newsItems, clientNewsState }`, sem saber o que é "válido".
 - **`src/repositories/JsonDatabase.js`** — leitura/escrita do arquivo JSON. Recebe o caminho do arquivo por injeção (`new JsonDatabase(caminho)`), em vez de um caminho fixo — é isso que permite os testes usarem um arquivo temporário isolado em vez de sujar `data/db.json`.
 - **`src/errors/AppError.js`** — erros tipados (`NotFoundError` → 404, `ValidationError` → 400, `ConflictError` → 409); o `errorHandler` central (`src/middlewares/errorHandler.js`) converte qualquer um deles numa resposta JSON consistente, e loga com stack trace qualquer erro _não_ esperado (bug) sem vazar detalhes internos para quem chamou a API.
-- **`src/app.js`** — fábrica do app Express (`createApp({ dbPath })`), sem `listen`. **`src/server.js`** só lê a config e chama `app.listen`. Essa separação é o que permite os testes de integração instanciarem o app inteiro sem abrir uma porta de rede.
+- **`src/app.js`** — fábrica do app Express (`createApp({ dbPath })`), sem `listen`. **`src/server.js`** exporta `start(overrides)`, que lê a config, faz o auto-seed se a base estiver vazia e chama `app.listen`; só chama `start()` sozinho quando rodado como script (`node src/server.js`). Essa separação é o que permite os testes de integração/unitários instanciarem o app ou o server inteiros sem abrir uma porta de rede fixa nem tocar na config real.
+- **`src/middlewares/requestLogger.js`** e **`src/middlewares/basicAuth.js`** — extraídos de `app.js` para serem testáveis isoladamente (sem precisar montar o app inteiro nem mexer em `process.env` global); `app.js` só decide _se_ e _quando_ cada um entra em vigor.
+- **`src/routes/health.routes.js`** + **`src/controllers/healthController.js`** — o endpoint `/health`, seguindo o mesmo padrão rota→controller dos demais, sempre fora do Basic Auth.
+- **`src/utils/time.js`** — `formatRelativeTime`, usado pelo sino de notificações; aceita um relógio (`now`) injetável para os testes não dependerem de tempo real passando.
+- **`src/config/index.js`** — expõe tanto a config já carregada do `process.env` do processo atual quanto `loadConfig(env)`, a função pura por trás dela — o que permite testar várias combinações de variáveis de ambiente sem precisar recarregar módulos.
 
 ## Como rodar
 
@@ -153,16 +157,35 @@ navegador vai passar a pedir usuário/senha antes de abrir qualquer página
 ## Testes
 
 ```bash
-npm test          # roda toda a suíte (unitários + integração)
+npm test              # roda toda a suíte (unitários + integração)
 npm run test:watch
+npm run test:coverage # roda a suíte e imprime o relatório de cobertura
 ```
 
-40 testes automatizados, sem precisar do servidor rodando nem tocar em
-`data/db.json` (cada teste usa seu próprio arquivo temporário, criado e
-apagado por `tests/helpers/testDb.js`):
+113 testes automatizados, com **100% de cobertura de statements, branches,
+funções e linhas** (`jest.config.js` define `coverageThreshold` em 100% para
+`src/**/*.js` — `npm run test:coverage` falha se qualquer alteração futura
+baixar esse número). Nenhum teste precisa do servidor rodando nem toca em
+`data/db.json`: cada um usa seu próprio arquivo temporário, criado e apagado
+por `tests/helpers/testDb.js`.
 
-- **`tests/unit/newsService.test.js`** — regra de negócio pura via `NewsService`: validação de categoria/título/target, publicação single-client, em massa e broadcast, filtragem de `clientIds` inexistentes, idempotência ao publicar 2x, contagem de não lidas, `markRead`/`markAllRead`, e os 404/400/409 esperados.
-- **`tests/integration/admin.api.test.js`** e **`tenant.api.test.js`** — a mesma coisa, mas batendo nos endpoints HTTP de verdade com [supertest](https://github.com/ladjs/supertest), incluindo o fluxo completo "criar → publicar → aparece só para o cliente certo".
+Suítes unitárias (`tests/unit/`) — uma por módulo de `src/`, isolando cada
+peça da arquitetura em camadas (config, server, app, middlewares, rotas via
+controller, repository, service, erros, utilitários):
+
+- **`newsService.test.js`** — regra de negócio pura via `NewsService`: validação de categoria/título/target, publicação single-client, em massa e broadcast, filtragem de `clientIds` inexistentes, idempotência ao publicar 2x, contagem de não lidas, `markRead`/`markAllRead`, ordenação por data e os 404/400/409 esperados.
+- **`newsRepository.test.js`** — camada de persistência isolada do service, incluindo os caminhos "não encontrado" que o service normalmente blinda antes de chegar aqui.
+- **`jsonDatabase.test.js`** — leitura/escrita do arquivo JSON, criação automática de diretórios e o erro de base corrompida.
+- **`appError.test.js`**, **`errorHandler.test.js`** — erros tipados e o middleware central de erro (413 de payload grande, erro operacional vs. bug não tratado).
+- **`basicAuth.test.js`**, **`requestLogger.test.js`** — os dois middlewares extraídos de `app.js`, testados sem precisar subir o app inteiro.
+- **`config.test.js`**, **`server.test.js`**, **`app.test.js`**, **`seed.test.js`** — bootstrap do serviço: carregamento de config a partir de variáveis de ambiente, auto-seed em base vazia, e os erros de uso incorreto (`createApp` sem `dbPath`).
+- **`time.test.js`** — formatação de tempo relativo ("agora", "5 min", "3 h", "2 d") com relógio injetado, sem depender de tempo real passando.
+
+Suítes de integração (`tests/integration/`) batem nos endpoints HTTP de
+verdade com [supertest](https://github.com/ladjs/supertest):
+
+- **`admin.api.test.js`** e **`tenant.api.test.js`** — todas as rotas de admin e do SPA do cliente, incluindo o fluxo completo "criar → publicar → aparece só para o cliente certo".
+- **`basicAuth.api.test.js`** — a proteção opcional por senha (401 sem credenciais, 200 com credenciais corretas, `/health` sempre aberto).
 
 ## Qualidade de código
 

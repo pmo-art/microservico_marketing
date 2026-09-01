@@ -184,6 +184,50 @@ describe("NewsService — publicação (single / bulk / broadcast)", () => {
   });
 });
 
+describe("NewsService — listagem admin ordena por createdAt (mais recente primeiro)", () => {
+  let ctx;
+  beforeEach(() => {
+    ctx = buildTestService();
+  });
+  afterEach(() => ctx.cleanup());
+
+  test("mantém a ordem correta mesmo quando o item mais novo já está armazenado antes do mais antigo", () => {
+    // Manipula o estado diretamente (em vez de criar via createNewsItem, que
+    // sempre usa "agora" como createdAt) para controlar com precisão a
+    // ordem de inserção x a ordem cronológica — é o único jeito de exercitar
+    // os dois lados do comparador de ordenação de forma determinística.
+    const state = ctx.service.repo.db.read();
+    state.newsItems = [
+      {
+        id: "mais-novo",
+        status: "draft",
+        createdAt: "2026-08-27T10:00:00.000Z",
+        publishedAtSystem: null,
+        category: "melhoria",
+        title: "Novo",
+        subtitle: "D",
+        description: "",
+        target: { mode: "all" },
+      },
+      {
+        id: "mais-antigo",
+        status: "draft",
+        createdAt: "2026-08-20T10:00:00.000Z",
+        publishedAtSystem: null,
+        category: "melhoria",
+        title: "Antigo",
+        subtitle: "D",
+        description: "",
+        target: { mode: "all" },
+      },
+    ];
+    ctx.service.repo.db.write(state);
+
+    const { items } = ctx.service.listNewsItemsAdmin();
+    expect(items.map((i) => i.id)).toEqual(["mais-novo", "mais-antigo"]);
+  });
+});
+
 describe("NewsService — notificações (sino) por cliente", () => {
   let ctx;
   let itemId;
@@ -227,6 +271,33 @@ describe("NewsService — notificações (sino) por cliente", () => {
     expect(() => ctx.service.getVersionsForClient("fantasma")).toThrow(NotFoundError);
     expect(() => ctx.service.getNotificationsForClient("fantasma")).toThrow(NotFoundError);
     expect(() => ctx.service.getUnreadCountForClient("fantasma")).toThrow(NotFoundError);
+  });
+
+  test("com 2 notificações, mantém a mais recente primeiro quando ela já está na frente", () => {
+    // Idem ao teste de ordenação da listagem admin: manipula o estado
+    // diretamente para controlar deliveredAt sem depender de "agora" nem de
+    // esperar tempo real passar entre duas publicações.
+    const state = ctx.service.repo.db.read();
+    state.clientNewsState = [
+      { clientId: "jaboatao", newsItemId: itemId, read: false, deliveredAt: "2026-08-27T10:00:00.000Z" },
+      { clientId: "jaboatao", newsItemId: itemId, read: false, deliveredAt: "2026-08-20T10:00:00.000Z" },
+    ];
+    ctx.service.repo.db.write(state);
+
+    const notifs = ctx.service.getNotificationsForClient("jaboatao");
+    expect(notifs.map((n) => n.deliveredAt)).toEqual(["2026-08-27T10:00:00.000Z", "2026-08-20T10:00:00.000Z"]);
+  });
+
+  test("com 2 notificações fora de ordem, reordena colocando a mais recente primeiro", () => {
+    const state = ctx.service.repo.db.read();
+    state.clientNewsState = [
+      { clientId: "jaboatao", newsItemId: itemId, read: false, deliveredAt: "2026-08-20T10:00:00.000Z" },
+      { clientId: "jaboatao", newsItemId: itemId, read: false, deliveredAt: "2026-08-27T10:00:00.000Z" },
+    ];
+    ctx.service.repo.db.write(state);
+
+    const notifs = ctx.service.getNotificationsForClient("jaboatao");
+    expect(notifs.map((n) => n.deliveredAt)).toEqual(["2026-08-27T10:00:00.000Z", "2026-08-20T10:00:00.000Z"]);
   });
 });
 

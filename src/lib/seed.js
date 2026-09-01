@@ -153,6 +153,9 @@ function run(dbPath = config.dbPath) {
   );
 }
 
+/* istanbul ignore if -- só roda quando `node src/lib/seed.js` (ou `npm run
+   seed`) é o processo principal; sob testes, `run()` é sempre chamado
+   diretamente pelo módulo de teste, então este branch nunca deve executar aqui. */
 if (require.main === module) {
   run();
 }

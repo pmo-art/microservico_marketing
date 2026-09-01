@@ -2,23 +2,13 @@
 
 const { NotFoundError, ValidationError, ConflictError } = require("../errors/AppError");
 const { CATEGORIES } = require("../domain/categories");
+const { formatRelativeTime } = require("../utils/time");
 const {
   newsItemCreateSchema,
   newsItemUpdateSchema,
   clientCreateSchema,
   validate,
 } = require("../validation/schemas");
-
-function relativeTime(isoDate) {
-  const diffMs = Date.now() - new Date(isoDate).getTime();
-  const minutes = Math.floor(diffMs / 60000);
-  if (minutes < 1) return "agora";
-  if (minutes < 60) return `${minutes} min`;
-  const hours = Math.floor(minutes / 60);
-  if (hours < 24) return `${hours} h`;
-  const days = Math.floor(hours / 24);
-  return `${days} d`;
-}
 
 function toClientVersionView(newsItem) {
   const meta = CATEGORIES[newsItem.category];
@@ -154,7 +144,7 @@ class NewsService {
         icon: meta.icon,
         read: delivery.read,
         deliveredAt: delivery.deliveredAt,
-        relativeTime: relativeTime(delivery.deliveredAt),
+        relativeTime: formatRelativeTime(delivery.deliveredAt),
       };
     });
   }

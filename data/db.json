@@ -4,267 +4,267 @@
       "id": "pgdf",
       "name": "PGDF",
       "subdomain": "pgdf.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.097Z"
+      "createdAt": "2026-09-01T12:32:53.098Z"
     },
     {
       "id": "pge-paraiba",
       "name": "PGE Paraíba",
       "subdomain": "pge-paraiba.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.098Z"
+      "createdAt": "2026-09-01T12:32:53.099Z"
     },
     {
       "id": "pge-mato-grosso-processo",
       "name": "PGE Mato Grosso – Processo",
       "subdomain": "pge-mato-grosso-processo.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.098Z"
+      "createdAt": "2026-09-01T12:32:53.100Z"
     },
     {
       "id": "pge-espirito-santo",
       "name": "PGE Espírito Santo",
       "subdomain": "pge-espirito-santo.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.098Z"
+      "createdAt": "2026-09-01T12:32:53.100Z"
     },
     {
       "id": "pge-mato-grosso-divida-ativa",
       "name": "PGE Mato Grosso – Dívida Ativa",
       "subdomain": "pge-mato-grosso-divida-ativa.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.098Z"
+      "createdAt": "2026-09-01T12:32:53.100Z"
     },
     {
       "id": "pge-maranhao",
       "name": "PGE Maranhão",
       "subdomain": "pge-maranhao.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.098Z"
+      "createdAt": "2026-09-01T12:32:53.100Z"
     },
     {
       "id": "pge-sergipe-precatorios",
       "name": "PGE Sergipe – Precatórios",
       "subdomain": "pge-sergipe-precatorios.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.099Z"
+      "createdAt": "2026-09-01T12:32:53.100Z"
     },
     {
       "id": "pge-rio-grande-do-norte-processo",
       "name": "PGE Rio Grande do Norte – Processo",
       "subdomain": "pge-rio-grande-do-norte-processo.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.099Z"
+      "createdAt": "2026-09-01T12:32:53.101Z"
     },
     {
       "id": "pge-rio-grande-do-norte-divida",
       "name": "PGE Rio Grande do Norte – Dívida",
       "subdomain": "pge-rio-grande-do-norte-divida.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.099Z"
+      "createdAt": "2026-09-01T12:32:53.101Z"
     },
     {
       "id": "pgm-maceio",
       "name": "PGM Maceió",
       "subdomain": "pgm-maceio.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.100Z"
+      "createdAt": "2026-09-01T12:32:53.101Z"
     },
     {
       "id": "pgm-joao-pessoa",
       "name": "PGM João Pessoa",
       "subdomain": "pgm-joao-pessoa.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.100Z"
+      "createdAt": "2026-09-01T12:32:53.105Z"
     },
     {
       "id": "pgm-cuiaba",
       "name": "PGM Cuiabá",
       "subdomain": "pgm-cuiaba.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.100Z"
+      "createdAt": "2026-09-01T12:32:53.105Z"
     },
     {
       "id": "pgm-cariacica",
       "name": "PGM Cariacica",
       "subdomain": "pgm-cariacica.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.100Z"
+      "createdAt": "2026-09-01T12:32:53.105Z"
     },
     {
       "id": "pgm-aracruz",
       "name": "PGM Aracruz",
       "subdomain": "pgm-aracruz.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.100Z"
+      "createdAt": "2026-09-01T12:32:53.105Z"
     },
     {
       "id": "pgm-viana",
       "name": "PGM Viana",
       "subdomain": "pgm-viana.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.101Z"
+      "createdAt": "2026-09-01T12:32:53.105Z"
     },
     {
       "id": "pgm-linhares",
       "name": "PGM Linhares",
       "subdomain": "pgm-linhares.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.101Z"
+      "createdAt": "2026-09-01T12:32:53.106Z"
     },
     {
       "id": "pgm-santo-antonio-de-jesus",
       "name": "PGM Santo Antônio de Jesus",
       "subdomain": "pgm-santo-antonio-de-jesus.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.101Z"
+      "createdAt": "2026-09-01T12:32:53.106Z"
     },
     {
       "id": "pgm-teresina",
       "name": "PGM Teresina",
       "subdomain": "pgm-teresina.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.101Z"
+      "createdAt": "2026-09-01T12:32:53.106Z"
     },
     {
       "id": "pgm-lucas-do-rio-verde",
       "name": "PGM Lucas do Rio Verde",
       "subdomain": "pgm-lucas-do-rio-verde.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.101Z"
+      "createdAt": "2026-09-01T12:32:53.106Z"
     },
     {
       "id": "pgm-niteroi",
       "name": "PGM Niterói",
       "subdomain": "pgm-niteroi.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.102Z"
+      "createdAt": "2026-09-01T12:32:53.108Z"
     },
     {
       "id": "sao-luis",
       "name": "PGM São Luís",
       "subdomain": "sao-luis.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.103Z"
+      "createdAt": "2026-09-01T12:32:53.109Z"
     },
     {
       "id": "pgm-santa-luzia",
       "name": "PGM Santa Luzia",
       "subdomain": "pgm-santa-luzia.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.103Z"
+      "createdAt": "2026-09-01T12:32:53.110Z"
     },
     {
       "id": "pgm-curvelo",
       "name": "PGM Curvelo",
       "subdomain": "pgm-curvelo.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.103Z"
+      "createdAt": "2026-09-01T12:32:53.110Z"
     },
     {
       "id": "jaboatao",
       "name": "PGM Jaboatão dos Guararapes",
       "subdomain": "jaboatao.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.103Z"
+      "createdAt": "2026-09-01T12:32:53.110Z"
     },
     {
       "id": "pgm-camaragibe",
       "name": "PGM Camaragibe",
       "subdomain": "pgm-camaragibe.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.103Z"
+      "createdAt": "2026-09-01T12:32:53.110Z"
     },
     {
       "id": "pgm-ilheus",
       "name": "PGM Ilhéus",
       "subdomain": "pgm-ilheus.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.104Z"
+      "createdAt": "2026-09-01T12:32:53.110Z"
     },
     {
       "id": "pgm-juiz-de-fora",
       "name": "PGM Juiz de Fora",
       "subdomain": "pgm-juiz-de-fora.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.104Z"
+      "createdAt": "2026-09-01T12:32:53.111Z"
     },
     {
       "id": "pgm-eusebio",
       "name": "PGM Eusébio",
       "subdomain": "pgm-eusebio.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.104Z"
+      "createdAt": "2026-09-01T12:32:53.111Z"
     },
     {
       "id": "pgm-araruama",
       "name": "PGM Araruama",
       "subdomain": "pgm-araruama.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.104Z"
+      "createdAt": "2026-09-01T12:32:53.111Z"
     },
     {
       "id": "pgm-porto-velho",
       "name": "PGM Porto Velho",
       "subdomain": "pgm-porto-velho.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.104Z"
+      "createdAt": "2026-09-01T12:32:53.111Z"
     },
     {
       "id": "pgm-sao-jose-do-rio-preto",
       "name": "PGM São José do Rio Preto",
       "subdomain": "pgm-sao-jose-do-rio-preto.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.105Z"
+      "createdAt": "2026-09-01T12:32:53.111Z"
     },
     {
       "id": "pgm-amargosa",
       "name": "PGM Amargosa",
       "subdomain": "pgm-amargosa.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.105Z"
+      "createdAt": "2026-09-01T12:32:53.111Z"
     },
     {
       "id": "pgm-tiangua",
       "name": "PGM Tianguá",
       "subdomain": "pgm-tiangua.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.105Z"
+      "createdAt": "2026-09-01T12:32:53.112Z"
     },
     {
       "id": "pgm-vitoria",
       "name": "PGM Vitória",
       "subdomain": "pgm-vitoria.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.105Z"
+      "createdAt": "2026-09-01T12:32:53.112Z"
     },
     {
       "id": "pgm-aquiraz",
       "name": "PGM Aquiraz",
       "subdomain": "pgm-aquiraz.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.105Z"
+      "createdAt": "2026-09-01T12:32:53.112Z"
     },
     {
       "id": "pgm-campos-dos-goytacazes",
       "name": "PGM Campos dos Goytacazes",
       "subdomain": "pgm-campos-dos-goytacazes.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.105Z"
+      "createdAt": "2026-09-01T12:32:53.112Z"
     },
     {
       "id": "pgm-cachoeiro-do-itapemirim",
       "name": "PGM Cachoeiro do Itapemirim",
       "subdomain": "pgm-cachoeiro-do-itapemirim.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.106Z"
+      "createdAt": "2026-09-01T12:32:53.112Z"
     },
     {
       "id": "pbprev",
       "name": "PBPREV",
       "subdomain": "pbprev.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.106Z"
+      "createdAt": "2026-09-01T12:32:53.112Z"
     },
     {
       "id": "cagepa",
       "name": "CAGEPA",
       "subdomain": "cagepa.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.106Z"
+      "createdAt": "2026-09-01T12:32:53.113Z"
     },
     {
       "id": "uepb",
       "name": "UEPB",
       "subdomain": "uepb.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.106Z"
+      "createdAt": "2026-09-01T12:32:53.113Z"
     },
     {
       "id": "cni",
       "name": "CNI",
       "subdomain": "cni.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.106Z"
+      "createdAt": "2026-09-01T12:32:53.113Z"
     },
     {
       "id": "seuma-tiangua",
       "name": "SEUMA Tianguá",
       "subdomain": "seuma-tiangua.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.106Z"
+      "createdAt": "2026-09-01T12:32:53.113Z"
     },
     {
       "id": "ipam",
       "name": "IPAM",
       "subdomain": "ipam.spa.coreplan.com.br",
-      "createdAt": "2026-09-01T11:39:50.107Z"
+      "createdAt": "2026-09-01T12:32:53.113Z"
     }
   ],
   "newsItems": [
     {
-      "id": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "id": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "status": "published",
-      "createdAt": "2026-09-01T11:39:50.108Z",
-      "publishedAtSystem": "2026-09-01T11:39:50.109Z",
+      "createdAt": "2026-09-01T12:32:53.115Z",
+      "publishedAtSystem": "2026-09-01T12:32:53.115Z",
       "category": "inteligencia_artificial",
       "title": "IA passa a apoiar a triagem de expedientes",
       "subtitle": "O SPA agora lê o conteúdo recebido, identifica o tipo de demanda e direciona automaticamente o expediente ao núcleo responsável.",
@@ -275,10 +275,10 @@
       }
     },
     {
-      "id": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "id": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "status": "published",
-      "createdAt": "2026-09-01T11:39:50.109Z",
-      "publishedAtSystem": "2026-09-01T11:39:50.111Z",
+      "createdAt": "2026-09-01T12:32:53.115Z",
+      "publishedAtSystem": "2026-09-01T12:32:53.117Z",
       "category": "melhoria",
       "title": "Assinatura automática reduz etapas na geração de documentos",
       "subtitle": "Com o usuário autenticado, o SPA pode gerar e assinar documentos por carimbo dentro do próprio fluxo, tornando a operação mais simples e ágil.",
@@ -289,10 +289,10 @@
       }
     },
     {
-      "id": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "id": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "status": "published",
-      "createdAt": "2026-09-01T11:39:50.112Z",
-      "publishedAtSystem": "2026-09-01T11:39:50.113Z",
+      "createdAt": "2026-09-01T12:32:53.117Z",
+      "publishedAtSystem": "2026-09-01T12:32:53.118Z",
       "category": "novo_fluxo",
       "title": "Execução Fiscal ganha fluxo mais integrado e automatizado",
       "subtitle": "O novo fluxo reúne distribuição, elaboração de peças, peticionamento e novas movimentações, com integração às comunicações do Tribunal.",
@@ -303,10 +303,10 @@
       }
     },
     {
-      "id": "2f4f0c7d-df65-4a4e-97a1-87fc27973afa",
+      "id": "f1da7481-1195-4f61-97d4-c86429d45f96",
       "status": "published",
-      "createdAt": "2026-09-01T11:39:50.114Z",
-      "publishedAtSystem": "2026-09-01T11:39:50.114Z",
+      "createdAt": "2026-09-01T12:32:53.119Z",
+      "publishedAtSystem": "2026-09-01T12:32:53.120Z",
       "category": "resultado",
       "title": "Arrecadação avança 8,94% no primeiro semestre de 2026",
       "subtitle": "O resultado reflete a evolução da gestão e do acompanhamento da arrecadação na PGM São Luís.",
@@ -323,783 +323,783 @@
   "clientNewsState": [
     {
       "clientId": "pgdf",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pge-paraiba",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pge-mato-grosso-processo",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pge-espirito-santo",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pge-mato-grosso-divida-ativa",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pge-maranhao",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pge-sergipe-precatorios",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pge-rio-grande-do-norte-processo",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pge-rio-grande-do-norte-divida",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-maceio",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-joao-pessoa",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-cuiaba",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-cariacica",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-aracruz",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-viana",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-linhares",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-santo-antonio-de-jesus",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-teresina",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-lucas-do-rio-verde",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-niteroi",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "sao-luis",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-santa-luzia",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-curvelo",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "jaboatao",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-camaragibe",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-ilheus",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-juiz-de-fora",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-eusebio",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-araruama",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-porto-velho",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-sao-jose-do-rio-preto",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-amargosa",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-tiangua",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-vitoria",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-aquiraz",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-campos-dos-goytacazes",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgm-cachoeiro-do-itapemirim",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pbprev",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "cagepa",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "uepb",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "cni",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "seuma-tiangua",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "ipam",
-      "newsItemId": "3eb76249-104f-43f8-ae0e-08f57e357e1e",
+      "newsItemId": "73f9f676-8c79-4967-8f22-0ef5f7e8c0de",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.109Z"
+      "deliveredAt": "2026-09-01T12:32:53.115Z"
     },
     {
       "clientId": "pgdf",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pge-paraiba",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pge-mato-grosso-processo",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pge-espirito-santo",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pge-mato-grosso-divida-ativa",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pge-maranhao",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pge-sergipe-precatorios",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pge-rio-grande-do-norte-processo",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pge-rio-grande-do-norte-divida",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-maceio",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-joao-pessoa",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-cuiaba",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-cariacica",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-aracruz",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-viana",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-linhares",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-santo-antonio-de-jesus",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-teresina",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-lucas-do-rio-verde",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-niteroi",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "sao-luis",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-santa-luzia",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-curvelo",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "jaboatao",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-camaragibe",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-ilheus",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-juiz-de-fora",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-eusebio",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-araruama",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-porto-velho",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-sao-jose-do-rio-preto",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-amargosa",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-tiangua",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-vitoria",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-aquiraz",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-campos-dos-goytacazes",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgm-cachoeiro-do-itapemirim",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pbprev",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "cagepa",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "uepb",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "cni",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "seuma-tiangua",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "ipam",
-      "newsItemId": "5983e482-b78f-491b-858f-ae5c6c95b3b4",
+      "newsItemId": "0f56e86e-d748-4faf-affe-9118745ef9ce",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.111Z"
+      "deliveredAt": "2026-09-01T12:32:53.117Z"
     },
     {
       "clientId": "pgdf",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pge-paraiba",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pge-mato-grosso-processo",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pge-espirito-santo",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pge-mato-grosso-divida-ativa",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pge-maranhao",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pge-sergipe-precatorios",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pge-rio-grande-do-norte-processo",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pge-rio-grande-do-norte-divida",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-maceio",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-joao-pessoa",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-cuiaba",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-cariacica",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-aracruz",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-viana",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-linhares",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-santo-antonio-de-jesus",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-teresina",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-lucas-do-rio-verde",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-niteroi",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "sao-luis",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-santa-luzia",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-curvelo",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "jaboatao",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-camaragibe",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-ilheus",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-juiz-de-fora",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-eusebio",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-araruama",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-porto-velho",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-sao-jose-do-rio-preto",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-amargosa",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-tiangua",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-vitoria",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-aquiraz",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-campos-dos-goytacazes",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pgm-cachoeiro-do-itapemirim",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "pbprev",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "cagepa",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "uepb",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "cni",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "seuma-tiangua",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "ipam",
-      "newsItemId": "1ddd1553-127a-44e4-a3b6-4f69fb98ff5f",
+      "newsItemId": "e4417d50-6066-4e37-8c52-5cc88916c953",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.113Z"
+      "deliveredAt": "2026-09-01T12:32:53.118Z"
     },
     {
       "clientId": "sao-luis",
-      "newsItemId": "2f4f0c7d-df65-4a4e-97a1-87fc27973afa",
+      "newsItemId": "f1da7481-1195-4f61-97d4-c86429d45f96",
       "read": false,
-      "deliveredAt": "2026-09-01T11:39:50.114Z"
+      "deliveredAt": "2026-09-01T12:32:53.120Z"
     }
   ]
 }

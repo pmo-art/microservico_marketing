@@ -108,6 +108,42 @@ describe("Admin API — /admin/*", () => {
     expect(res.body.error).toMatch(/não encontrada/);
   });
 
+  test("GET /admin/clients lista os clientes cadastrados", async () => {
+    await request(ctx.app).post("/admin/clients").send({ id: "jaboatao", name: "A", subdomain: "a" });
+    const res = await request(ctx.app).get("/admin/clients");
+    expect(res.status).toBe(200);
+    expect(res.body.items).toHaveLength(1);
+    expect(res.body.items[0].id).toBe("jaboatao");
+  });
+
+  test("GET /admin/news lista as novidades cadastradas (rascunho e publicadas)", async () => {
+    await request(ctx.app)
+      .post("/admin/news")
+      .send({ category: "melhoria", title: "T", subtitle: "D", target: { mode: "all" } });
+    const res = await request(ctx.app).get("/admin/news");
+    expect(res.status).toBe(200);
+    expect(res.body.items).toHaveLength(1);
+    expect(res.body.categories).toBeDefined();
+  });
+
+  test("GET /admin/news/:id retorna a novidade quando ela existe", async () => {
+    const created = await request(ctx.app)
+      .post("/admin/news")
+      .send({ category: "melhoria", title: "T", subtitle: "D", target: { mode: "all" } });
+    const res = await request(ctx.app).get(`/admin/news/${created.body.id}`);
+    expect(res.status).toBe(200);
+    expect(res.body.id).toBe(created.body.id);
+  });
+
+  test("PUT /admin/news/:id atualiza campos da novidade", async () => {
+    const created = await request(ctx.app)
+      .post("/admin/news")
+      .send({ category: "melhoria", title: "Original", subtitle: "D", target: { mode: "all" } });
+    const res = await request(ctx.app).put(`/admin/news/${created.body.id}`).send({ title: "Atualizado" });
+    expect(res.status).toBe(200);
+    expect(res.body.title).toBe("Atualizado");
+  });
+
   test("GET / serve a página inicial (não o 404 de API)", async () => {
     const res = await request(ctx.app).get("/");
     expect(res.status).toBe(200);

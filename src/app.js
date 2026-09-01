@@ -9,6 +9,9 @@ const NewsRepository = require("./repositories/NewsRepository");
 const NewsService = require("./services/NewsService");
 const buildAdminRouter = require("./routes/admin.routes");
 const buildTenantRouter = require("./routes/tenant.routes");
+const buildHealthRouter = require("./routes/health.routes");
+const requestLogger = require("./middlewares/requestLogger");
+const createBasicAuth = require("./middlewares/basicAuth");
 const { notFoundHandler, errorHandler } = require("./middlewares/errorHandler");
 
 /**
@@ -32,13 +35,7 @@ function createApp({ dbPath, silent = false } = {}) {
   app.use(express.json({ limit: "25mb" }));
 
   if (!silent) {
-    app.use((req, res, next) => {
-      const startedAt = Date.now();
-      res.on("finish", () => {
-        console.log(`${req.method} ${req.originalUrl} -> ${res.statusCode} (${Date.now() - startedAt}ms)`);
-      });
-      next();
-    });
+    app.use(requestLogger());
   }
 
   // Proteção opcional por senha simples (HTTP Basic Auth) — só entra em
@@ -51,30 +48,10 @@ function createApp({ dbPath, silent = false } = {}) {
   // hospedagem não caírem por causa da senha.
   const { BASIC_AUTH_USER, BASIC_AUTH_PASS } = process.env;
   if (BASIC_AUTH_USER && BASIC_AUTH_PASS) {
-    app.use((req, res, next) => {
-      if (req.path === "/health") return next();
-      const [scheme, encoded] = (req.headers.authorization || "").split(" ");
-      if (scheme === "Basic" && encoded) {
-        const [user, pass] = Buffer.from(encoded, "base64").toString("utf-8").split(":");
-        if (user === BASIC_AUTH_USER && pass === BASIC_AUTH_PASS) return next();
-      }
-      res.set("WWW-Authenticate", 'Basic realm="SPA Novidades"');
-      res.status(401).send("Autenticação necessária.");
-    });
+    app.use(createBasicAuth({ user: BASIC_AUTH_USER, pass: BASIC_AUTH_PASS, skipPaths: ["/health"] }));
   }
 
-  app.get("/health", (req, res) =>
-    res.json({
-      ok: true,
-      service: "spa-novidades-svc",
-      uptime: process.uptime(),
-      // Ver comentário em src/version.js: serve para confirmar que o
-      // servidor respondendo é o código da última entrega, e não um
-      // processo antigo esquecido rodando na mesma porta.
-      version: require("./version").BUILD,
-    })
-  );
-
+  app.use(buildHealthRouter());
   app.use("/clients", buildTenantRouter(newsService));
   app.use("/admin", buildAdminRouter(newsService));
 
