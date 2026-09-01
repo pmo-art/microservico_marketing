@@ -219,8 +219,7 @@
 
       <label>Destino</label>
       <div class="target-modes">
-        <label><input type="radio" name="mode" value="single" checked /> 1 cliente</label>
-        <label><input type="radio" name="mode" value="bulk" /> Vários clientes</label>
+        <label><input type="radio" name="mode" value="bulk" checked /> Vários clientes</label>
         <label><input type="radio" name="mode" value="all" /> Todos os clientes</label>
       </div>
       <div class="client-list" id="client-checkboxes"></div>
@@ -451,9 +450,7 @@ async function startEdit(id) {
 
   document.getElementById("f-date").value = item.publishedAt || "";
 
-  const mode = item.target.mode === "all"
-    ? "all"
-    : (item.target.clientIds.length === 1 ? "single" : "bulk");
+  const mode = item.target.mode === "all" ? "all" : "bulk";
   document.querySelector(`input[name="mode"][value="${mode}"]`).checked = true;
   const selectedIds = item.target.mode === "clients" ? item.target.clientIds : [];
   document.querySelectorAll('input[name="client"]').forEach((cb) => {
@@ -555,13 +552,8 @@ document.getElementById("form-news").addEventListener("submit", async (e) => {
     target = { mode: "all" };
   } else {
     const selected = Array.from(document.querySelectorAll('input[name="client"]:checked')).map(c => c.value);
-    if (mode === "single" && selected.length !== 1) {
-      msg.textContent = "Selecione exatamente 1 cliente para o modo '1 cliente'.";
-      msg.className = "msg err";
-      return;
-    }
-    if (mode === "bulk" && selected.length < 2) {
-      msg.textContent = "Selecione 2 ou mais clientes para o modo 'Vários clientes'.";
+    if (mode === "bulk" && selected.length < 1) {
+      msg.textContent = "Selecione ao menos 1 cliente para o modo 'Vários clientes'.";
       msg.className = "msg err";
       return;
     }
